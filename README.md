@@ -19,4 +19,4 @@ Currently learning Python and AI integration.
 - **ELF File Analyzer**: parses ELF headers (C)
 - **BMP Image Processing Tool** (C)
 
-📫 andreihelju1@gmail.com
+📫 andreiheljiu1@gmail.com
